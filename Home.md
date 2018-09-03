@@ -10,6 +10,18 @@ The plugin runs on top of jQuery and there's a small footprint. It leverages fea
 
 ## How to Start using Slideforms? 
 
+### Installing the Packages
+
+You can download the jquery.slideform.js and slideform.css files from the dist directory in this repository. Then add them to your html document. Remember that slideform needs jQuery to run. 
+
+You can also download the package as a npm dependency:
+
+```
+npm install slideform --save
+```
+
+### Creating the First HTML elements
+
 The first step is to create a form element. Then, every slide within the form uses the `.slideform-slide` class to be recognized as a slide. 
 
 Within each slide, you must add a `.slideform-group` div to enclose all content. This will serve as the container to hold the inputs and any other content you might want to add. 
