@@ -54,3 +54,30 @@ We have two behaviors for checkboxes and lists.
 
 
 #### Buttons Behaviors
+
+
+## Events 
+
+Slideform comes with some handy events to use in your code. 
+
+#### goForward
+
+```
+$('form').trigger('goForward'); 
+```
+
+
+#### goBack
+
+```
+$('form').trigger('goBack'); 
+```
+
+
+#### goTo
+
+```
+$('form').trigger('goTo', [ slide ]); 
+```
+
+*slide (int)*: The 0 indexed value of the slide.  
